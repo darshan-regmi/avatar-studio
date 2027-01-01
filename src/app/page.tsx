@@ -2,10 +2,6 @@ import { SiteHeader } from "@/components/site-header";
 import { AvatarGenerator } from "@/features/avatar-generator/components/avatar-generator";
 import { DICEBEAR_WEBSITE_URL } from "@/features/avatar-generator/lib/dicebear-api";
 
-// The generator is fully client-side, so there is no server segment to validate
-// for instant navigation.
-export const instant = false;
-
 export default function Home() {
   return (
     <div className="flex flex-1 flex-col">
